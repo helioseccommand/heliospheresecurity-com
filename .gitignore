@@ -1,0 +1,24 @@
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.verify/
+
+# Build output & local Wrangler state
+dist/
+.wrangler/
+node_modules/
+
+# Local secrets, hooks & overrides (never commit)
+.githooks/
+.gitleaks.toml
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+wrangler.local.*
+*.pem
+*.key
+*.p12
+*.pfx
